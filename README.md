@@ -75,3 +75,8 @@ Use 4 steps, CFG `1.0`, and euler. The negative prompt is ignored at CFG 1. This
 ## Files
 
 - `flux2_klein_9b_v2.json` — the workflow
+- `LICENSE` — CC BY 4.0 license
+
+## License
+
+This workflow is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You're free to use, share and adapt it, including commercially, as long as you credit **BloodRaiNxp** ([@BloodRaiNxp on X](https://x.com/BloodRaiNxp)).
