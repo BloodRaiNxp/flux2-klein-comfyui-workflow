@@ -5,7 +5,7 @@ A text-to-image ComfyUI workflow for FLUX.2 Klein 9B (base, fp8). It includes th
 
 by BloodRaiNxp
 
-![Workflow overview](images/WorkFlow.png)
+![Workflow overview](images/WorkFlow.png?v=2)
 
 ## Requirements
 
