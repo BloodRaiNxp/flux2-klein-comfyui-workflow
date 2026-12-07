@@ -1,11 +1,15 @@
 # FLUX.2 Klein 9B ComfyUI Workflow
 
-A text-to-image ComfyUI workflow for FLUX.2 Klein 9B (base, fp8). It includes three optional LoRA slots, a reference-image edit path, and a 1.5x detail upscale pass. Both optional groups start bypassed, so a first run is plain text-to-image.
-
+A text-to-image ComfyUI workflow for FLUX.2 Klein 9B (base, fp8). It includes three optional LoRA slots, a reference-image edit path, and a 1.5x detail upscale pass. Both optional groups start bypassed, so a first run is plain text-to-image. Size cheat sheet built in.
 
 by BloodRaiNxp
 
 ![Workflow overview](images/WorkFlow.png?v=2)
+
+## Also available
+
+- **Klein_xp Finisher**: finish a picture you already have with inpaint and a 2x detail upscale. [GitHub](https://github.com/BloodRaiNxp/klein-xp-finisher-comfyui-workflow) ([Civitai](https://civitai.com/models/3076687))
+- **Klein_xp Advanced**: text to image, reference edit, hires fix, inpaint, and a 2x detail upscale in one graph with a switch panel. [GitHub](https://github.com/BloodRaiNxp/klein-xp-advanced-comfyui-workflow) ([Civitai](https://civitai.com/models/3076663))
 
 ## Requirements
 
@@ -79,4 +83,4 @@ Use 4 steps, CFG `1.0`, and euler. The negative prompt is ignored at CFG 1. This
 
 ## License
 
-This workflow is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You're free to use, share and adapt it, including commercially, as long as you credit **BloodRaiNxp** ([@BloodRaiNxp on X](https://x.com/BloodRaiNxp)).
+This workflow is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You're free to use and share it, including commercially, as long as you credit **BloodRaiNxp** ([@BloodRaiNxp on X](https://x.com/BloodRaiNxp)).
