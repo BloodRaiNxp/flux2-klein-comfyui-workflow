@@ -1,4 +1,4 @@
-# FLUX.2 Klein 9B ComfyUI Workflow
+# 🖤 FLUX.2 Klein 9B Workflow: LoRA + Reference + Upscale
 
 A text-to-image ComfyUI workflow for FLUX.2 Klein 9B (base, fp8). It includes three optional LoRA slots, a reference-image edit path, and a 1.5x detail upscale pass. Both optional groups start bypassed, so a first run is plain text-to-image. Size cheat sheet built in.
 
